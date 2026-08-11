@@ -1,0 +1,11 @@
+{
+    "ITEM-101": {
+        "item_id": "ITEM-101",
+        "warehouse_id": "WH-01",
+        "sku": "AI-ACCEL-XYZ",
+        "description": "AI Accelerator Chip",
+        "quantity_on_hand": 500,
+        "quantity_reserved": 10,
+        "unit_cost": 250.0
+    }
+}

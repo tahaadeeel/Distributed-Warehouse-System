@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  inventory:
+    build: .
+    command: uvicorn inventory_service.main:app --host 0.0.0.0 --port 8001
+    ports:
+      - "8001:8001"
+
+  order:
+    build: .
+    command: uvicorn order_service.main:app --host 0.0.0.0 --port 8002
+    ports:
+      - "8002:8002"
+
+  fulfillment:
+    build: .
+    command: uvicorn fulfillment_service.main:app --host 0.0.0.0 --port 8003
+    ports:
+      - "8003:8003"
+
+  audit:
+    build: .
+    command: uvicorn audit_service.main:app --host 0.0.0.0 --port 8004
+    ports:
+      - "8004:8004"
+
+  gateway:
+    build: .
+    command: uvicorn gateway.main:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    depends_on:
+      - inventory
+      - order
+      - fulfillment
+      - audit

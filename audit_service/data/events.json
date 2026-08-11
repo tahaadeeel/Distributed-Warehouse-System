@@ -1,0 +1,117 @@
+[
+    {
+        "event_id": "e96e6948-b1eb-4126-998c-57c43ccd3c95",
+        "source_service": "order_service",
+        "event_type": "ORDER_CREATED",
+        "payload": {
+            "order_id": "ORD-5000",
+            "customer_name": "Tech Innovations Inc.",
+            "customer_address": "404 Silicon Ave",
+            "lines": [
+                {
+                    "sku": "AI-ACCEL-XYZ",
+                    "quantity": 10
+                }
+            ],
+            "status": "PENDING",
+            "created_at": "2026-08-12T02:44:27.823319",
+            "total_amount": 2500.0
+        },
+        "timestamp": "2026-08-12T02:44:27.862833"
+    },
+    {
+        "event_id": "06ef9821-172a-41e4-9505-45eb4c801929",
+        "source_service": "fulfillment_service",
+        "event_type": "SAGA_STARTED",
+        "payload": {
+            "saga_id": "b6de38fb-fb7b-41eb-8263-b9a662cda21c",
+            "order_id": "ORD-5000",
+            "step": "RESERVING_STOCK",
+            "status": "STARTED",
+            "completed_steps": [],
+            "started_at": "2026-08-12T02:44:27.881024",
+            "completed_at": null
+        },
+        "timestamp": "2026-08-12T02:44:27.898470"
+    },
+    {
+        "event_id": "4939b45a-38f5-41b6-bb75-9791cfd39015",
+        "source_service": "order_service",
+        "event_type": "ORDER_STATUS_CHANGED",
+        "payload": {
+            "order_id": "ORD-5000",
+            "status": "FULFILLING"
+        },
+        "timestamp": "2026-08-12T02:44:27.942129"
+    },
+    {
+        "event_id": "a5778a05-e40d-4fef-b009-1b4f6dd2fc09",
+        "source_service": "inventory_service",
+        "event_type": "STOCK_RESERVED",
+        "payload": {
+            "status": "RESERVED",
+            "item_id": "ITEM-101",
+            "warehouse_id": "WH-01",
+            "quantity": 10
+        },
+        "timestamp": "2026-08-12T02:44:27.970488"
+    },
+    {
+        "event_id": "667df49c-025a-4334-82cf-bbd6f458e45e",
+        "source_service": "fulfillment_service",
+        "event_type": "SAGA_STEP_TRANSITION",
+        "payload": {
+            "saga_id": "b6de38fb-fb7b-41eb-8263-b9a662cda21c",
+            "order_id": "ORD-5000",
+            "step": "ASSIGNING_WAREHOUSE",
+            "status": "STARTED",
+            "completed_steps": [
+                {
+                    "action": "RESERVE",
+                    "item_id": "ITEM-101",
+                    "quantity": 10,
+                    "idem_key": "saga-b6de38fb-fb7b-41eb-8263-b9a662cda21c-line-0"
+                }
+            ],
+            "started_at": "2026-08-12T02:44:27.881024",
+            "completed_at": null
+        },
+        "timestamp": "2026-08-12T02:44:27.991457"
+    },
+    {
+        "event_id": "a3adc145-3f9a-47b5-a47d-0c344c9a4bcd",
+        "source_service": "order_service",
+        "event_type": "ORDER_STATUS_CHANGED",
+        "payload": {
+            "order_id": "ORD-5000",
+            "status": "CONFIRMED"
+        },
+        "timestamp": "2026-08-12T02:44:28.037293"
+    },
+    {
+        "event_id": "322f847f-8024-406f-8a1b-a9b70c6961a4",
+        "source_service": "fulfillment_service",
+        "event_type": "SAGA_COMPLETED",
+        "payload": {
+            "saga_id": "b6de38fb-fb7b-41eb-8263-b9a662cda21c",
+            "order_id": "ORD-5000",
+            "step": "COMPLETED",
+            "status": "COMPLETED",
+            "completed_steps": [
+                {
+                    "action": "RESERVE",
+                    "item_id": "ITEM-101",
+                    "quantity": 10,
+                    "idem_key": "saga-b6de38fb-fb7b-41eb-8263-b9a662cda21c-line-0"
+                },
+                {
+                    "action": "SCHEDULE_ROUTE",
+                    "route_id": "c2df7e90-5dfc-4d01-99b6-b2d8e105e06f"
+                }
+            ],
+            "started_at": "2026-08-12T02:44:27.881024",
+            "completed_at": "2026-08-12T02:44:27.997067"
+        },
+        "timestamp": "2026-08-12T02:44:28.062385"
+    }
+]

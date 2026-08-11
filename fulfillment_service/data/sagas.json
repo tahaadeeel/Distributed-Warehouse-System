@@ -1,0 +1,22 @@
+{
+    "b6de38fb-fb7b-41eb-8263-b9a662cda21c": {
+        "saga_id": "b6de38fb-fb7b-41eb-8263-b9a662cda21c",
+        "order_id": "ORD-5000",
+        "step": "COMPLETED",
+        "status": "COMPLETED",
+        "completed_steps": [
+            {
+                "action": "RESERVE",
+                "item_id": "ITEM-101",
+                "quantity": 10,
+                "idem_key": "saga-b6de38fb-fb7b-41eb-8263-b9a662cda21c-line-0"
+            },
+            {
+                "action": "SCHEDULE_ROUTE",
+                "route_id": "c2df7e90-5dfc-4d01-99b6-b2d8e105e06f"
+            }
+        ],
+        "started_at": "2026-08-12T02:44:27.881024",
+        "completed_at": "2026-08-12T02:44:27.997067"
+    }
+}

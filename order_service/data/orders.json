@@ -1,0 +1,16 @@
+{
+    "ORD-5000": {
+        "order_id": "ORD-5000",
+        "customer_name": "Tech Innovations Inc.",
+        "customer_address": "404 Silicon Ave",
+        "lines": [
+            {
+                "sku": "AI-ACCEL-XYZ",
+                "quantity": 10
+            }
+        ],
+        "status": "CONFIRMED",
+        "created_at": "2026-08-12T02:44:27.823319",
+        "total_amount": 2500.0
+    }
+}

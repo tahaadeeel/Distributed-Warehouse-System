@@ -1,0 +1,11 @@
+{
+    "c2df7e90-5dfc-4d01-99b6-b2d8e105e06f": {
+        "route_id": "c2df7e90-5dfc-4d01-99b6-b2d8e105e06f",
+        "saga_id": "b6de38fb-fb7b-41eb-8263-b9a662cda21c",
+        "warehouse_id": "WH-01",
+        "destination_address": "404 Silicon Ave",
+        "estimated_distance": 15.5,
+        "estimated_cost": 25.0,
+        "status": "SCHEDULED"
+    }
+}

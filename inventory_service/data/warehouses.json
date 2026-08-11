@@ -1,0 +1,11 @@
+{
+    "WH-01": {
+        "warehouse_id": "WH-01",
+        "name": "Central Logistics Hub",
+        "region": "North",
+        "address": "100 Industry Way",
+        "item_ids": [
+            "ITEM-101"
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "saga-b6de38fb-fb7b-41eb-8263-b9a662cda21c-line-0": {
+        "sku": "AI-ACCEL-XYZ",
+        "quantity": 10,
+        "result": {
+            "status": "RESERVED",
+            "item_id": "ITEM-101",
+            "warehouse_id": "WH-01",
+            "quantity": 10
+        }
+    }
+}
